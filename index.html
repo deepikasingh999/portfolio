@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+<div id="header">
+    <div class="container"> 
+        <nav>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTczOVSbma28SrD7M2xR8J3nVmsIF5b3uvNcA&s" alt="" class="logo">
+            <ul id="top-data">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Service</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+              <i class="ri-close-line"></i>
+            </ul>
+            <i class="ri-menu-line"></i>
+        </nav>
+        <div class="header">
+            <p>UI/UX Designer</p>
+            <h1>Hi, i'm <span> Deepika Singh</span></h1>
+        </div>
+    </div>
+</div>
+
+<!-- about -->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxITEhUSEhIWFhUXGBUYFxgXFRUXFxcXFxgdGBcYFRcYHSggGB0lGxcVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGBAQFy0dHx0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tLTctNzctLS0rKy0rLf/AABEIARIAuAMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAFAAECAwQGBwj/xAA/EAABAwIDBQUGBAQGAgMAAAABAAIRAyEEEjEFQVFhcQaBkaGxEyIywdHwB0JS4WJygvEUFSMzQ8KishYkkv/EABkBAAMBAQEAAAAAAAAAAAAAAAABAgMEBf/EACQRAQEAAgICAgICAwAAAAAAAAABAhEDIRIxQVETYQRxFCIy/9oADAMBAAIRAxEAPwD2qU4TJ1IMU0pyUyDPKUpioveBcoCcpZljq4sNu45etz4Bc7tbtlTpnLSBqPmI0A6qLnIcwtdbnVGIx9OmJe8DvXnm0O1lZw+JrSZEDlwvdBvZ16xJLnE8Af7Qs7zfTWcP29JrdqaA0l3TRU//ADChwf4T6FefM2M5nvVK7maWB4XuSU+K2qRZmURYOMTHOBJUflyX+LF37O2VD8zajRxLbJ3dtMHMCo5x/hY4/JeW1dqPNi9hPUoe/aTgc2YE8iDHgVc5Mk3jxeys7YYMmDVyHg8Fhv8AzIzSrBwDmuBB0IMjxXkGyu1edvs8UG1qRsSQC5n1RKlWGCcMTh3n/CPjO0GQwkwHAagcRuVzNncXqEpZli2fjBUaHAzP34haw5XtJ5SBTSkmEpTSmTSgJykmTICwJKIKeUFokyeVFzoQCJXJdpe1jaJyMAfU3CbDmefJWdrO0Hs2mlSu9w3bgvPi85r3cbuO5v1Kw5M76jbDCe62YjaFaoYc85nancBwahGL2ixgy0jJJILtescb8FVtbHaUmyMwGYiASNYB0E37imwQpU3Cq+C/8g/RIgAA8BvWOvmtf1BLCUG0253TmIElxk31A4aq7/NTEtBvpNhH6iBu4cfNCn7ToF0ve53cPn4Ips/H4VxE06jjqC4iO4KVHG1qrbvyQQYBaHHqYNul0PxvahgtlbPJsHqV0lbB4Z4zOYBN/icT3hAcd/h2fDh5v8RBjyTmiAsVtyk4Rk/8D6g3UKVIOuKTQL3LHDwzLbVx8TkpsZzLT5AArDVxg1fUJ5Brp9LK/wCk39pF5aQWgTxAj771Y3bFWmx7YGR1nAybwbjx8lmZi82jYH6nfIb1VXrNMhujdSdPPiqib063sr2yexgAOZrTduh7jqu6wnbai52V0NNviMLwzZtUioQJA0jjJAvz0RHbGMNOq2+YZWjoct+qrdl0nUs29/wu1GP08QQR3ELc14OhXgGzdrvEOpvLe/1Xa7I7aVAP9QZgIk6EdU5nr2Vw+npgKZCdkbeo1xDXe9wPy4onv7lcu0asWJJkk9hNIlRL1Q7GtiZ4+SeyXucgPaHa/s2nL8R0B0H8R+i3YzaLWtnlK8r7YbYNVxDZyb/1O5cgs+TL4jTDHfdDtq7bHtIDs0k5uLuN4UX1Q0ySTNugbMeV1z9d5J+GI56deK0UsfEWmNS4wJ5cbLHTTfYhTb7QggW1BIu7hC3vwbGDPXcNLUwQJ/mOp6IH/mzz+fuE+ZKuwuV7sz3yTui3TK0epS0rf0z45z6zv9OnlG6G2HebnwSZgKtP85nkABy0XRhjg2GEacmjpO4IXiMRl19kD09oe65TlHpgqV8WDm9qY3zP9vNTd2hxPwmpmHAmmbcgRZYsZinu1M9G5QsIl0jO0bpEuPkLKpEWt79pU9H1NdwzNIPVtuKzOxeHDruqHhIt3wSsFTDs3Z3u3CAO/eoYbZz3GQ2Ar8YndbqlYOIMy3gBryj73J8S8ublFuIGg+p5qb8CYEiIgAm39zKI7TYxjC4mZIAPdP1S3D0H7Kp5myfyug9NfrHVasaGueA6+aPICI81l2bVim+d7ge5sfVTxL5AcNxJjlJgjxBS32PhRUaabjl11j9Q+5RHA4/gSN37eHqslZ4extoIO7kfvyWQOgjnbvBsfkizcOXTq8JtJ1JwewmCfA/JeodlO1ArgMfAdFufReM4avEjcdx57vNGdjVjnGUkOF2nfIvlOn2UpdC9veUkF7L7Y/xFKT8bLPHoe9OtpZWN6FnslZMTDBmJGUC8hWVsUBaCVw3bbbpJ9kzhfvtJ5clOeWlY47rDt/bzqhOX4RYdJ1jj9FxGIxEzm03X1O8nl9EXx1UNbDSdxe7r+Ucz5Dqg+NAvYgkHnoLx96lYztsE4vEkzoBu1PjCHvNXdfwhaa2Jvw6wPmsr6pP5j3T+y0kQnSo1Dc+s+iI4UQQTB6/RYcLEib30JPoF0eHp0XCXUfD3R1SyOCOB2iSMuV27TI1vnZb6lA5ZbTMnWHt/6x5IHV2TTc3MMwA/hAF/46hv3BC6lUNMClmjc4k+MER4KNKuQhi9k1iZFDNvlx/eVWdhH/kZltucSO8OAEd6oZtnFCzWho4Nzk+AKy1DUqXqvI4/mf3TZu76KtJ20NwlNuuZ/IWb5QlUxTm2aA3pqsVWo1ohrD1dMnqTCo9pBmQTy06D6p+I2srPeT3jn4SrcU/M2DLjMNHXf4QFkNQ66mwHXitdABvu6uAiOGbee+3emTJXcBlYNTAtw3+N/BXUKhMj73j5rKxhNUHqeVhI9VcwEO8Y5gJ0oZlSG9P2j5KFYT3X+icN93pPqFU927qfAWQYuHSGni3019StmGquHvAwReeY/ssdAf6LHcC6e8ghXF2WR19J8dVnpT0zsTjf/sMc2ctVuVw3B+o8wR3pkB7G17iD8MO5SDu62TKsb0jObr0za+L9hTe/lDZtcjjy1PReQYraOdz6pNphs2zv3TyGsckf/ETbJqP/AMPTMwRmO6TujldcZXaPh/K2R1P5neNuhSyu6rCaadoYlrWhjszjc2BiTvJ32XPY2u5xhxNtCDDh9ei2Y+m9ogEX4H97IHXBGv33hVjCyqdQNv7w7wR36WUAR+oHpKqDzx+avpUXHh4KkrqMD9XkPmui2ZXaB8LZ6kk+HqufZRcNenKVqY9wsSQeAF/mosXOnS4bF03Oh2vAOJ+enirMVi8Oz4iyP0gx4umUBJcBr4SP/wBHQfeiG1Tm+Ed/HpKnxO5C+N23qKYpAHcIjlYn1lAn16jnfHM2sfkIAVlHBzrp96lTqtayzbcTv/YK5qJu6rp0QJnW/T9zyWjB4cvOoy7+PgNFVg6Be7T9hxRenTDBGjjqQN3PlJCMqJGGrRhwy6Dfy5dVUaJa8PGhgkcQdfvoukwGzszQHQC6XATuFhB3yQ6O5WVdmtLcrdQZHI6/v/dTs9B7tmgEVPykz3EX9QqGU2mtRbxY2evu/JFNn1w6m6k8QWyI4ayBynyWLaeGyvovb072mJ7xPgnKLFG2MBkJH6XO8oQerSgHp6ldTtolxc+3vaffUeSH43CDLO+30v5JSnYyYepFECbk/U+i2OYHFw/U1sbveyglDGtiGxvJ8bDzHmt+Lqy4OHFv/rHoEydD2LecwbpIIM8N/W480ll7MPLatJx0zCe91/mklJsVp2zTc0vcfic90HiZgu8SR/Sg1V0Q1okm3Qd66btUwisW2tn4WLiTadLEeK4vH4zJZjr3kj68FM9q+GTGvAMTmPX78kPcS46n5dy1f4ifiYCeMAegUW1ZNmgd3oFrOmd7Rw9Ge7X6IzgH0wRmgx9x970LzHQW0siOBwhNzfffRKnIJV8UKjvdbAFmgCwHTf8AupMBaPdbB3kxJnWT8gr8P7OnfMP3PAKT8bm+EQ293Q0LK2tZIHtwL6pyizRrG/kOK2HZDW/EYG4Ay48realRrONgTB1j3R04lE2UgfisOA+9E7S1ATF0GxaWNtADbnvlCalMTABPU+cA/NdTisNJk6bhvPduVGE2K5xzEW3Deep3BLy0dx2BU6DjF7ToBDf3RjBvZApETm+F28HeHcokojW2Vkt39OnJCq9PKZGsR4+lrSjexrTdi6hYTlM0xGQ290ARBO8HVUM2i10/qgf3HNDBiolpmLrDiTlOZpVSJtEcdXioKg/NAdznQ9b+QWnEVszA3XRzfmPKECq1szTP3vUqeKgAzof7hOwtj+JacgeI90u7+HkrHimGu1JApu6iPKQT4IbSxoyBp0EkeB/ZQxOJvI302R/SB4peJ+S/EYOQ2pxJHdaO+yH4ge6bfDfjJ0F+i24GsX076ZjHlPlZSxdPLPUfsE5dFYLbAphzmsvJcyI0uR8pTLV2Gol+IaNYy+IaUk8U5F27qRWcYudOgAXB12Enlx+gXpf4hYB3tfaASCHdbD0uuAptl19JAncDb5InWx9B76DjAAgBWMowLXNpWmuwzE/QBRquiw00jijYkUUqcngEapPzQ1on0HC6FMaZgG/3ddDs1oaPdGc8jDR1dp4SpyXhEX4BrBmdE+vRYnNeDMN37vmFsq1Mztfav3BvwD7470RwWxnv96of6R8/os96aa36C8LUrOIizd5DT89V0OBwbhEA9XEenFFsHsuIgDvP7IpRwQ3mym5HqQKw2BDjpI3n5BGqOC3AffDkt+Hw7N0LYykAp1aNua2lgIaSBf7suVq4cSZXpdSmge2NhsqAkCHck5dB5btnBFhzDTf9VhcbRuO9dNtWg9oLH7tCuYrtgwd62xu2eUY3CDB3em4pmjd3j6KeIbOuo0PqFS18iDqFqzXl5yg8FOrUkjk0eioc6xPf9VKZAPcgC+AxQADRv+HjBIEnhIk9Sie0HAk7vfJ7gQB5z4LncAPfHUAeKKe0J9pvDYHfMnzKi+z307X8McPmxAcBZuYnhJEAJLrvw02P7DCh7h71SHdBFh80lrhj0zyvbF2kwJqgQYcGvA4e8NCOei8kr4CrTeWgS10FzCDma/fYjzG6F7PiHLBiWh1nAHqAdFnfa48hxWCqWy6D4j33nh0WRro1mF6H2lxdJrSHkAmL21GmbfB4rgqj2vcYM9Jgxw5edkSn6asBg2Pgm5O61uA53jzXSYbYjSBmc8jhMDy71y2zcS1rwA6Hfpdb7PJehbK95oWXJuNsNVXQwLGCAA0crLQ7aFGkJc4ABW4rDk2hc9jOzr3ukm1zed6zmvld36jViu2dFo9wyeQWEdoMTXMUmOPQQo1NlUaIBLcx4blSe1ppiKVNoy7gZ48ByWkkv/MZ3r3XQYTZGOdcnL3onS2TjmD/AHu7VANk9u3uq5cs6aEa/fou02ft2nV0MHgbHwKVmvZTv0rwb8WP9xoI47/VEdVP20pws6tzfaPZedpIF15btFkOLTqF7pUpyvLe3+zPZvFVo6quO6uiy7jjKg3qpw4K/EaqIYPvmumemCNEGY8USZgSWxu5jf3qGzMO1zr2+un0XcYDY4fTOUyQD981nnnpphjtw9PDOY73hpfhbcinZrCmrVpU/wBdQd4PH73It2lwMYam8WdJZ994lF/wswLX4ovP/GwkcJPu+kqscvKJyx8dvXKVMNAA0AAHQJKYTLoc7i6xWOs5WVaiyVHLCtgfbeyqVYTU3b+XVYNk4LD0nFjWxYEEwZNwZ8ijtZoNjvt4rJidjtB++775qfLRzHbgO1OwnNqOcB7rjmaQJ13W4LpPw2x76jXUqkk0yInXKeKLOwNitHZPZwbUe8ACSB13kpZ8nlNLww8bt1dDCAi4VOIwM2CL0RDUgAsfFp5PPNvYIlxpg5bEk6GBqAeKI7H2PQNJzabGiWkAxv4rbt/CXnjvQbCsqAkhxA4DjxKvDPxLPDycRjOzdVlRzAIcYEZTmkHVjt0zc8kZ2TsXGU3Nvm0Jkw4cg68hdfRwj3g5nuJI46X3Qj+Dw4bp9/dvBVly7mkY8fjdsGBqOgZtd6L0wptpDgpkLLx0u1S4LmO2uDFSi7iAunqlBtvGaT+hU+jkeJ4pt/vco4cXhEtqYUtidfroobIwpc+w/Kfl+y6pl1tjce9D3Z/Y2d0uFiV1Ox8E/D1gPymWn5eKIbDwLBTYZ965gdZE+JRVmFkhzt1wPRc+V23nTi+3rcradIfme4+C6/8ADTZYp0HVYg1Tb+Rlh4mSua7Q4U4nHUcO03A96N2YyfIFepYai1jWsaIDQAByC6OKajm5b2vBSUUlvtk89qvWd70nvVDnrntbHJ+SIVWShRejDHAgHiAs8mmDFXoSEQ2VRygBUVNYRTAsULFabfdUcqYvsomoqtiZEMVhw4QUGqbPg8kc9qCqaglTe1Y9MFCkAiVFqpDFex0JSC1cQqqjlJz1nqvTtEius9Dcf7zSOK01XLO9qztaRwe38F7wAE8Ai/ZrYOVgc/V27gjFTAguzHVJ23qNI5DJI4AmO9X5WzSdd7HcLQYwe6se3dtU8NTL3G5s1s3J+96AbU7W5WOcymbD81gvOBjq2Lrh1Vxc5xDWtGgBMZWjcq4+PaM8tPXfw22cXGpjql31SQ2dzeXou8CxbJwQo0adMflaB3gXWwLrjkvdTCSZJUTy6rUWd1Qpq71nc9c7ZeXIlgK8s6SO7cghetOBrQcu53qllOjxuqNYMhziTut9UfwDAd64ZuLcyoYuDqFvobcOkwso2ddWsqwJXIna2Lze6xjm8338gimC2zVd7rqLgfEeKLT8RF8tPJXNfKohxu7wSYIUw9NUpZlUSq3PRRpe56zVXqLnqBuptOTRpUCnTFI1b1hdgGzotrjdPCA5jtTh4w9T+UoF+EGyvb4sVCPdpAvM/q0b6rqe0gzUag/hPoin4QbINHDOeRBqO05NsurgvVc3NO9u+ClNlFIBdDnSBSTBvNJMPIKpWUvV9cLG5YNlwcmbUIM81BpCcFAFHNDocN4U8HgQ5yxYfEw08r/VYz2nptd/uRB0IIWVxvw2xy+3X4amGPyxzRukQuDb2ma45ge9bKXa8NiYcPAqfCrs6dmqnBc/S7X0HauynmtFLbVN/wALwehSuKdC7lS5Rp1gQo1HKKuIuKYKBcna5BphVvck6pG9Y6lcaSgL2PumqPSa2BdUufKQZMW2ZHFehbMpBtNjW6ZR6Lz+ou+2bUmkw/wt9F08Dn52sFSTSkulzHlJPCSQePVwsDwiddqG1AVk2QAUlBSQE6b4MqzFbJpVQCWi6oha8NUMZT1CVVhdVlHZZrR7jiNNI+atwXZwj3S4kc4AvdO7aGWxnwVlHaBdYT4qd10y4idLs1hct2tnpaON7rVhNi0KfvNY0O4gAeCrwHO6JNdZZZZbB6bYTveoEqFRygJ51W+useIxYGpXIbe7XBsspQ53kOqrHC5XpOWcx9uqxW0L5Rcq/CUou4y7hwXj9Wo+o7NUeSTzgdyQEaOcP6iuj/H69sPz/p7FVqRrruVtJlpXjtPGVW3bWqD+t31RHD9p8Yz/AJ838zWn5KL/ABsviqn8ifT0ysF2ewDNBh5EeBXh9HtxWHxsY7pLfqux7N/ihhmM9nWp1G6wWw4fIq+LiyxvaOXkxynT1FqcBDNm7cw9ZjalOswtdp7wBnhBvKJArZglKdQKSYeVYliG1QjWJahVduqwjZiKQTuCimEgVKnUggqtRLwLnRAHGYJrrmFtw2zmcAubwvaKgBHtW25rfR7T4ffVYP6gsssMm2Oc06VmGhPlhAndsMIBes3uk+gWSv23wu55P9Dvop/HfpXnPt0dWoBvXO7c7R06I9519w3noua2/wBsiQW0RrvK4fE13PdmeSSeK1w4N95Ms+aT0MbZ7S1axIacreWp6lDKDVRTC0sXXJJ6c1tvtcwq1oVdPDvOjVb7F4/KUAxUMycEqBTJMGUsqgCtFIygM+JcQAd7TI/Ze2/hN2gfXpmjUdmLAC0nWLCOY4LxfHU7dQfJdf8Ag/tDJjabSbVGlnfHu/8Ap5qaI97CSYJKabznENQqu3VGq7UMxDFi2CKgSo0XOMNaT0+aKYPZucy74d3NHsPQa0Q0ABRlnIrHDYFhtgk/G6OQufFTxXZKjUs8OI/ncPEBdAQrmBZXPJt4YuIx34eUHN/0y6m7ccxcO8FefbW2bVw1Q06ogjQ7nDiCvfMiE9oNgUsVTLKjf5XRdp4grTDms9s8+OWdPCiUgUS27sephappVBza7c5vEIcuyWXuOWzV0Upso3hJKUyQFMBShOkmDZeKYNCkmKARnc495lL2zhqJ6J0pQDtrAq6m+Cs76QKrzluqALV7sB5+Sh2Zxho1qdSb06jT4EH/AKu8VTha2awvy3qnCz7Qjj/f6pB9YteDfjcJlh2NXz0KL/1U6Z8WhJZ1ccpXasDqcu9VurFZXG6xzuo1x7rXQC1sasmGCINC5nQXs1aympMarg1PSdohqYsV4hO5qeg53tZ2eZi6JYbPF2O/S4fIrwrFUXU3uY8Q5pII4EWK+li1eQfi7skU67K7Raq0h38zYv4R4Lfhy1dMeXHfbg5SUCUgV1udOU8qsOUmuQEkxThIIBk6SSAk1O5tlEFTQGY01ItObMLc1cQmQHv34c9q6eLoNpGG1qTQHN3FoEB7eVr8El4fs3aNTD1W1qLi17DIPqDxHJOo8T29nrix3LC03W3GPgFD8OVy8rp4xPCnREaZQzDlEKJWEraxqYrVS1WNVITaFMFQJSlMJOcuD/FzDZsI1/6KjT3OBb9F3ULl/wASqU7Prcsp8HBVhf8AaJy9V4UUycpl3uQpSlJJASBTgqCQKAtlKVXKcFAWBTCqUgUBY0pKKSAmmUQ5JAe8Y1oym33KyUWjh9ykkuDk9uzD024cIhQCSSyi61UwrGhJJWlKEiEySAsyjgue/EFo/wAvr2/KPUJJJ4+05enhQpjgPBL2beA8AnSXoOQvZt4DwCRpt4DwCSSAj7McB4BSNMcB4BJJAL2beA8AkaY4DwCSSAcUxwHgn9mOA8EkkA4YOA8Esg4DwSSQDezHAeCSSSA//9k=" alt="">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>
+    Hi! I'm <strong>Deepika Singh</strong>, from the Purnea district of Bihar. I completed my matriculation from 
+    <strong>S.R. DAV Public School, Purnea</strong> with 92% and my intermediate from the same school with 85%. 
+    Currently, I'm pursuing a <strong>B.Tech in Computer Science and Technology</strong>, and I’m passionate about coding, 
+    learning new technologies, and building creative digital experiences.
+                </p>
+
+                <div class="tab-title">
+                    <p class="tab-links  skill">Skills</p>
+                    <p class="tab-links experience">Experience</p>
+                    <p class="tab-links education">Education</p>
+                </div>
+
+                <div class="tab-contents"  id="skill-content">
+                    <ul>
+                    
+                    <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
+                    <li><span>Web Devlopment</span><br>Web app Development</li>
+                    <li><span>Generative AI</span><br>AI and Machine Training</li></ul>
+                </div>
+
+
+                <div class="tab-contents" id="experience-content">
+                    <ul >
+                
+                    <li><span>Intership</span><br>Puma</li>
+                    <li><span>Developer</span><br>CodeClouds</li>
+                    <li><span>porfessor</span><br>Goverment Engineering College</li></ul>
+                </div>
+
+
+                <div class="tab-contents "id="education-content">
+                    <ul >
+                
+                    <li><span>2028</span><br>Qualify Gate Examination</li>
+                    <li><span>2028-2030</span><br>M-Tech. from top IIT/NIT</li>
+                    <li><span>2031</span><br>Distance Learning P.hd</li></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- services----------------------------------- -->
+
+<div id="services">
+    <div class="container">
+         <h1 class="sub-title">My Services</h1>
+         <div class="services-list">
+            <div><i class="ri-pages-line"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero iusto maiores impedit in dolores accusamus?</p>
+            <a href="">Learn more</a>
+            </div>
+               <div><i class="ri-crop-line"></i>
+                <h2>Genrative AI</h2>
+                <p>Lorem ipsum dolor  adipisicing elit. Libero iusto maiores impedit in dolores accusamus?</p>
+            <a href="">Learn more</a>
+            </div>
+               <div><i class="ri-presentation-line"></i>
+                <h2>professor</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. impedit in dolores accusamus?</p>
+            <a href="">Learn more</a>
+            </div>
+         </div>
+    </div></div>
+
+<!-- 
+    ===portfolio================ -->
+
+    <div id="portfolio">
+        <div class="container">
+             <h1 class="sub-title">My Work</h1>
+             <div class="work-list">
+                <div class="work">
+                   
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2ViJTIwZGV2bG9wbWVudHxlbnwwfHwwfHx8MA%3D%3D">
+               <div class="layer">
+                <h3>Portfolio Website</h3>
+                <p>Design to create portfolio</p>
+                <a href="http://"><i class="ri-link"></i></a>
+               </div>
+                </div>
+                  <div class="work">
+                    <img src="https://plus.unsplash.com/premium_photo-1725907643701-9ba38affe7bb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z2VuZXJhdGl2ZSUyMGFpfGVufDB8fDB8fHww" alt="">
+               <div class="layer">
+                <h3>Generative AI</h3>
+                <p>Trand AI machine</p>
+                <a href="http://"><i class="ri-link"></i></a>
+               </div>
+                </div>
+                  <div class="work">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XVMWOpfqDFAbCXKD8Ayhgzr332Z9XKT3qw&s" alt="">
+              <div class="layer">
+                <h3>Goverment Professor</h3>
+                <p>Help the new born Engineer toRise and Shine</p>
+                <a href="http://"><i class="ri-link"></i></a>
+               </div>
+                </div>
+             </div>
+             <a href="http://" class="btn">See More</a>
+            </div>
+    </div>
+
+
+    <!-- ===========contact============ -->
+     <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="ri-send-plane-fill"></i>
+                        contactme@435.gamil.com</p>
+                    <p><i class="ri-phone-line"></i>
+                        0024350064</p>
+                    <div class="social-icon">
+                        <a href="http://"><i class="ri-instagram-line"></i></a>
+                        <a href="http://"><i class="ri-twitter-line"></i></a>
+                        <a href="http://"><i class="ri-facebook-circle-line"></i></a>
+                        <a href="http://"><i class="ri-github-fill"></i></a>
+                    </div>
+                    <a href="wallpaper.jpg" download class="btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                       <input type="text" name="Name" placeholder="Your Name" required>
+                       <input type="email" name="Email" placeholder="Your Email" required>
+                       <textarea name="Message"rows="6" placeholder="Add Your Message"></textarea>
+                       <button type="submit" class="btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+     </div>
+     <div class="proper">Fill the data properly</div>
+    <script src="style.js"></script>
+</body>
+</html>
